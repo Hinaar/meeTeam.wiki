@@ -1,5 +1,5 @@
 UI examples:
-![](meeTeam/TestConsolClient/Capture.PNG )
+[[https://github.com/Hinaar/meeTeam/TestConsolClient/Capture.PNG|alt=_]]
 
 ![](meeTeam/TestConsolClient/Capture1.PNG )
 
